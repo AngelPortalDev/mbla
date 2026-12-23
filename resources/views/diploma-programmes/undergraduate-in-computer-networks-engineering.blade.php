@@ -1,0 +1,1165 @@
+@extends('layouts.app')
+
+@section('content')
+    <!-- Paste ONLY the page body content here -->
+
+    <!-- backtotop - start -->
+    <div class="xb-backtotop">
+        <a href="#" class="scroll">
+            <i class="far fa-arrow-up"></i>
+        </a>
+    </div>
+    <!-- backtotop - end -->
+
+    <!-- Preloader - Start -->
+    <div id="preloader">
+        <div id="loader" class="loader">
+            <div class="loader-container">
+                <div class="loader-icon"><img src="{{ asset('/assets/img/logo/preloader.png') }}" alt="preloader"></div>
+            </div>
+        </div>
+    </div>
+    <!-- Preloader - End -->
+
+    <div class="body_wrap">
+
+
+
+        <!-- header search start -->
+        <div class="header-search-form-wrapper">
+            <div class="xb-search-close xb-close"></div>
+            <div class="header-search-container">
+                <form role="search" class="search-form" action="#">
+                    <input type="search" class="search-field" placeholder="Search …" value="" name="s">
+                    <button type="submit" class="search-submit"><i class="far fa-search"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="body-overlay"></div>
+        <!-- header search end -->
+
+        <!-- main area start  -->
+        <main>
+
+            <!-- breadcrumb start -->
+            <section class="breadcrumb bg_img ul_li" data-background="/assets/img/bg/breadcrumb_bg.webp">
+                <div class="container">
+                    <div class="breadcrumb__content text-center">
+                        <h1 class="breadcrumb__title_h1">Undergraduate Diploma in Computer Networks Engineering</h1>
+                        <!-- {{-- <p class="breadcrumb__desc">Explore Our Comprehensive Programs</p> --}} -->
+                    </div>
+                </div>
+            </section>
+            <!-- breadcrumb end -->
+
+            <!-- course single start -->
+            <section class="course-single pt-120 pb-30">
+                <div class="container">
+                    <div class="course-single-image">
+                        <img src="/assets/img/course/UG-B.webp"
+                            alt="Students learning Computer Systems Engineering at Ascencia Malta, working on network infrastructure and server technologies in a practical IT environment." />
+                    </div>
+                    <div class="row flex-row-reverse mt-none-30">
+                        <div class="col-lg-4 mt-30">
+                            <div class="course-sidebar">
+                                <!-- <div class="course-sidebar__video pos-rel">
+                                                    <img src="/assets/img/course/course_single2.jpg" alt="">
+                                                    <a class="btn-video btn-video-center popup-video" href="https://www.youtube.com/watch?v=cRXm1p-CNyk"><i class="fas fa-play"></i></a>
+                                                </div> -->
+                                <h3 class="course-sidebar__title">Programme Includes:</h3>
+                                <ul class="course-sidebar__list list-border-none list-unstyled">
+                                    <!-- <li><div><span><img src="/assets/img/icon/ci_01.svg" alt=""></span>Price:<span class="price">$120</span></div></li> -->
+                                    <li><span><img src="/assets/img/icon/ci_02.svg" alt="">Intakes:</span><span
+                                            class="ml-10">Jan/Apr/Jul/Oct</span></li>
+                                    <li><span><img src="/assets/img/icon/ci_03.svg" alt="">Duration:</span><span>1
+                                            year </span></li>
+                                    <li><span><img src="/assets/img/icon/ci_04.svg" alt="">ECTS:</span><span>60
+                                            credits</span></li>
+                                    <li><span><img src="/assets/img/icon/ci_05.svg"
+                                                alt="">Mode:</span><span>Face-to-face</span></li>
+                                    <li><span><img src="/assets/img/icon/ci_06.svg"
+                                                alt="">Language:</span><span>English</span></li>
+                                    <li><span><img src="/assets/img/icon/ci_07.svg" alt="">MQF Level / EQF Level
+                                            :</span><span>Level 5</span></li>
+                                    <li><span><img src="/assets/img/icon/ci_01.svg" alt="">EU Students Fees
+                                            :</span><span>€3,000</span></li>
+                                    <li><span><img src="/assets/img/icon/ci_01.svg" alt="">Non-EU Students Fees
+                                            :</span><span>€7,000</span></li>
+                                </ul>
+                                <div class="sidebar-btn mt-35">
+                                    <a class="thm-btn" href="{{ url('enrol-form') }}" target="_blank"
+                                        style="color:#ffffff">Enrol Now
+                                    </a>
+                                </div>
+                                <div class="course-sidebar__social-wrap ul_li mt-25">
+                                    <h4>Share on : </h4>
+                                    <ul class="course-sidebar__social ul_li">
+                                        <li><a href="https://www.facebook.com/ascenciamalta" target="_blank"><i
+                                                    class="fab fa-facebook-f"></i></a></li>
+                                        <li><a href="https://www.instagram.com/ascenciamalta" target="_blank"><i
+                                                    class="fab fa-instagram"></i></a></li>
+                                        <li><a href="https://www.linkedin.com/school/ascencia-malta" target="_blank"><i
+                                                    class="fab fa-linkedin-in"></i></a></li>
+                                        <li><a href="https://www.youtube.com/@ascenciamalta" target="_blank"><i
+                                                    class="fab fa-youtube"></i></a></li>
+                                        <li> <a href="https://www.tiktok.com/@ascenciamalta" target="_blank">
+                                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                                    <path
+                                                        d="M19.589 6.686a4.793 4.793 0 0 1-3.77-4.21h-3.357v13.458a2.886 2.886 0 1 1-2.886-2.886c.268 0 .526.038.772.104V9.75a6.243 6.243 0 0 0-.772-.048A6.243 6.243 0 1 0 15.82 16.0V8.937a8.143 8.143 0 0 0 4.769 1.548V6.686z" />
+                                                </svg></a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-8 mt-30">
+                            <div class="course-single-content mt-25">
+                                {{-- <div class="course-meta mt-none-30 ul_li mb-35">
+                                <div class="course-meta-item mt-30">
+                                    <div class="course-meta-author ul_li">
+                                        <div class="xb-item--avatar">
+                                            <img src="/assets/img/course/avatar.png" alt="">
+                                        </div>
+                                        <div class="xb-item--holder">
+                                            <span class="xb-item--title">Teacher</span>
+                                            <h3 class="xb-item--desig">David Martinez</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="course-meta-item mt-30">
+                                    <span class="xb-item--title">Category</span>
+                                    <h3 class="xb-item--desig">Management</h3>
+                                </div>
+                                <div class="course-meta-item mt-30">
+                                    <span class="xb-item--title">Review</span>
+                                    <ul class="xb-star ul_li">
+                                        <li><i class="fas fa-star"></i></li>
+                                        <li><i class="fas fa-star"></i></li>
+                                        <li><i class="fas fa-star"></i></li>
+                                        <li><i class="fas fa-star"></i></li>
+                                        <li><i class="fas fa-star"></i></li>
+                                    </ul>
+                                </div>
+                            </div> --}}
+                            <div class="course-meta-item mt-30"><h2 class="course-single-content_h1 text-start">Programme Overview</h2></div>
+                                <!-- <h1 class="course-single-content_h1">Undergraduate Diploma in Computer Networks Engineering
+                                </h1> -->
+                                <p>This programme is designed to equip students with essential knowledge and skills required
+                                    for basic network and IT setups, ensuring they are prepared for technical roles in the
+                                    industry. This programme is being developed in collaboration with ISB Technologies Malta
+                                    as a direct initiative to educate prospective recruits of ISB with the necessary
+                                    knowledge to
+                                    perform as Computer Systems Engineers, and to offer an opportunity to students who are
+                                    interested in Computer Systems Engineering to gain a recognised certification and to be
+                                    introduced to a leading local company and the way that they work in Computer Systems
+                                    Engineering in the local market.</p>
+
+                                <p>ISB Technologies delivers on-premises and cloud-based ICT systems together with
+                                    supporting services that any business may require. These services include Virtualisation
+                                    solutions, disaster recovery planning, Networking, IT Consultancy and round-the-clock IT
+                                    Support. ISB is a proud partner of CISCO, Office 365, ESSET, peplink, 3CX and HP.</p>
+
+                                <p>Students who complete the programme will be geared towards the local market and possess
+                                    the ability to:</p>
+                                <ul class="font">
+                                    <li> Assist the system engineer</li>
+                                    <li>Follow instructions for set up of client systems</li>
+                                    <li>Work directly with superiors for the completion of systems projects</li>
+                                    <li>Troubleshooting network and devices machines</li>
+                                    <li>Physical set up of new work stations for clients</li>
+                                    <li>On-site inspections (at clients)</li>
+                                    <li>Give basic instructions and information on what they are doing to help the client
+                                        understand the processes</li>
+                                    <li>Support clients and provide 1st line support guidance</li>
+                                    <li>Conduct preventive maintenance including cleaning the devices and taking
+                                        logs,identifying issues with the system, providing clients with recommendations</li>
+                                    <li>Installation of servers</li>
+                                    <li>Installation of firewalls</li>
+                                    <li>Conduct advanced troubleshooting of network system</li>
+                                    <li>Setting up and maintaining Microsoft 365 setups</li>
+                                    <li>Creating and maintaining back up systems</li>
+                                    <li>Ensure the smooth and efficient running of such systems and take action proactively
+                                    </li>
+                                </ul>
+
+                                {{-- <p>Our degree will give you the skills and practical experience you need to pursue projects with international organizations in different fields.</p>
+                            <h3>About the Diploma</h3>
+                            <p>An Undergraduate Diploma in Computer Networking is a specialized program that focuses on the design, configuration, and management of computer networks. It is ideal for individuals interested in pursuing careers in IT infrastructure, network administration, and cybersecurity.
+
+                                </p> --}}
+                                <!-- <h3 class="mt-60">What You'll Learn From This Course</h3>
+                                                <p>This course equips you with essential skills in strategic decision-making, leadership, and innovation. You’ll learn to navigate global markets, manage organizational change, and solve complex business challenges. Additionally, you'll enhance your communication.</p>
+                                                <h3>What You'll Learn From This Course</h3>
+                                                <p>This course equips you with essential skills in strategic decision-making, leadership, and innovation. You’ll learn to navigate global markets, manage organizational change, and solve complex business challenges. Additionally, you'll enhance your communication.</p>
+                                                <ul class="xb-list list-unstyled mb-55">
+                                                    <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>Make impactful decisions that drive success.</li>
+                                                    <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>Lead diverse teams and enhance performance.</li>
+                                                    <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>Cultivate and implement innovative ideas.</li>
+                                                    <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>Navigate global markets and cultural dynamics.</li>
+                                                </ul> -->
+
+
+                                <!-- <h3>Your Instructors</h3>
+                                                <div class="admin-info ul_li mb-65">
+                                                    <div class="xb-item--avatar">
+                                                        <img src="/assets/img/course/avatar2.jpg" alt="">
+                                                    </div>
+                                                    <div class="xb-item--holder">
+                                                        <h3 class="xb-item--name">david martinez</h3>
+                                                        <span class="xb-item--desig">Management Instructor</span>
+                                                        <ul class="xb-item--meta ul_li">
+                                                            <li><i class="fas fa-star"></i>4.7 Rating</li>
+                                                            <li><svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                <path d="M5.61133 7.50075V6.53875C5.61133 5.29725 6.48883 4.79675 7.56133 5.41425L8.39333 5.89525L9.22533 6.37625C10.2978 6.99375 10.2978 8.00775 9.22533 8.62525L8.39333 9.10625L7.56133 9.58725C6.48883 10.2048 5.61133 9.69775 5.61133 8.46275V7.50075Z" stroke="#5C5C54" stroke-width="1.2" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+                                                                <path d="M7.5 14C11.0899 14 14 11.0899 14 7.5C14 3.91015 11.0899 1 7.5 1C3.91015 1 1 3.91015 1 7.5C1 11.0899 3.91015 14 7.5 14Z" stroke="#5C5C54" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                                                              </svg>58 Courses</li>
+                                                            <li><svg width="13" height="15" viewBox="0 0 13 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                <path d="M6.57111 7.5C8.36216 7.5 9.81407 6.04493 9.81407 4.25C9.81407 2.45507 8.36216 1 6.57111 1C4.78006 1 3.32812 2.45507 3.32812 4.25C3.32812 6.04493 4.78006 7.5 6.57111 7.5Z" stroke="#5C5C54" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                                                                <path d="M12.1429 14C12.1429 11.4845 9.64577 9.44995 6.57143 9.44995C3.49709 9.44995 1 11.4845 1 14" stroke="#5C5C54" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+                                                              </svg>45 Student</li>
+                                                        </ul>
+                                                        <p>With 15 years in business and 10 years of teaching, our instructor excels in strategic planning and leadership.</p>
+                                                        <ul class="xb-social ul_li mt-30">
+                                                            <li><a href="#!"><i class="fab fa-facebook-f"></i></a></li>
+                                                            <li><a href="#!"><i class="fab fa-linkedin-in"></i></a></li>
+                                                            <li><a href="#!"><i class="fab fa-pinterest-p"></i></a></li>
+                                                            <li><a href="#!"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                                <path d="M9.52217 6.77491L15.4785 0H14.0671L8.89516 5.88256L4.76437 0H0L6.24656 8.89547L0 16H1.41155L6.87321 9.78782L11.2356 16H16L9.52183 6.77491H9.52217ZM7.58887 8.97384L6.95596 8.08805L1.92015 1.03974H4.0882L8.15216 6.72795L8.78507 7.61374L14.0677 15.0075H11.8997L7.58887 8.97418V8.97384Z" fill="#161A2C" />
+                                                              </svg></a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div> -->
+                                <!-- <h3>Ratings & Reviews</h3>
+                                                <div class="course-review-info ul_li">
+                                                    <div class="xb-item--review">
+                                                        <h2 class="xb-item--review-number">4.8</h2>
+                                                        <ul class="xb-star ul_li_center">
+                                                            <li><i class="fas fa-star"></i></li>
+                                                            <li><i class="fas fa-star"></i></li>
+                                                            <li><i class="fas fa-star"></i></li>
+                                                            <li><i class="fas fa-star"></i></li>
+                                                            <li><i class="fas fa-star"></i></li>
+                                                        </ul>
+                                                        <span class="xb-item--rating-text">1 rating</span>
+                                                    </div>
+                                                    <div class="xb-item--progress">
+                                                        <div class="xb-item--progress-item">
+                                                            <div class="xb-item--rating ul_li">
+                                                                <span>5</span>
+                                                                <i class="fas fa-star"></i>
+                                                            </div>
+                                                            <div class="progress" role="progressbar" aria-label="Example with label" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                                                                <div class="progress-bar" style="width: 95%"><span>25%</span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="xb-item--progress-item">
+                                                            <div class="xb-item--rating ul_li">
+                                                                <span>4</span>
+                                                                <i class="fas fa-star"></i>
+                                                            </div>
+                                                            <div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="26" aria-valuemin="0" aria-valuemax="100">
+                                                                <div class="progress-bar" style="width: 26%"><span>26%</span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="xb-item--progress-item">
+                                                            <div class="xb-item--rating ul_li">
+                                                                <span>3</span>
+                                                                <i class="fas fa-star"></i>
+                                                            </div>
+                                                            <div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="15" aria-valuemin="0" aria-valuemax="100">
+                                                                <div class="progress-bar" style="width: 15%"><span>15%</span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="xb-item--progress-item">
+                                                            <div class="xb-item--rating ul_li">
+                                                                <span>2</span>
+                                                                <i class="fas fa-star-half-alt"></i>
+                                                            </div>
+                                                            <div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="7" aria-valuemin="0" aria-valuemax="100">
+                                                                <div class="progress-bar" style="width: 7%"><span>7%</span></div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="xb-item--progress-item">
+                                                            <div class="xb-item--rating ul_li">
+                                                                <span>1</span>
+                                                                <i class="fas fa-star-half-alt"></i>
+                                                            </div>
+                                                            <div class="progress" role="progressbar" aria-label="Basic example" aria-valuenow="2" aria-valuemin="0" aria-valuemax="100">
+                                                                <div class="progress-bar" style="width: 2%"><span>2%</span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div> -->
+                                <!-- <div class="course-review ul_li mt-70">
+                                                    <div class="xb-item--avatar">
+                                                        <img src="/assets/img/course/avatar3.jpg" alt="">
+                                                    </div>
+                                                    <div class="xb-item--holder">
+                                                        <div class="ul_li mb-10">
+                                                            <h3 class="xb-item--name">Amanda Nicole</h3>
+                                                            <ul class="xb-star ul_li">
+                                                                <li><i class="fas fa-star"></i></li>
+                                                                <li><i class="fas fa-star"></i></li>
+                                                                <li><i class="fas fa-star"></i></li>
+                                                                <li><i class="fas fa-star"></i></li>
+                                                                <li><i class="fas fa-star"></i></li>
+                                                            </ul>
+                                                        </div>
+                                                        <h4 class="xb-item--ttl">“ Outstanding Course ”</h4>
+                                                        <p class="xb-item--contact">"An exceptional course that not only deepened my knowledge but also enhanced my professional skills. The instructors were knowledgeable and supportive throughout the journey."</p>
+                                                    </div>
+                                                </div> -->
+                            </div>
+                        </div>
+                    </div>
+                    <!-- <div class="course-bottom mt-85">
+                                        <h2>Courses You May Like</h2>
+                                        <div class="row">
+                                            <div class="col-lg-4 col-md-6 col-sm-6">
+                                                <div class="xb-program__wrapper mt-30">
+                                                    <div class="xb-item--img text-center">
+                                                        <a href="#!"><img src="/assets/img/program/pro-img02.png" alt=""></a>
+                                                    </div>
+                                                    <div class="xb-item--holder">
+                                                        <div class="xb-item--deprt ul_li_between">
+                                                            <span class="xb-item--group"># Management</span>
+                                                            <div class="xb-item--rating"><span>4.5</span> <img src="/assets/img/icon/rating.png" alt=""></div>
+                                                        </div>
+                                                        <h2 class="xb-item--title border-effect-2"><a href="#!">MBA in Mechanical Engineering..</a></h2>
+                                                        <ul class="xb-item--meta ul_li">
+                                                            <li><img src="/assets/img/icon/meta-icon01.png" alt="">250 Seat</li>
+                                                            <li><img src="/assets/img/icon/clock.png" alt="">14 Semester</li>
+                                                        </ul>
+                                                        <div class="xb-item--dep-btn">
+                                                            <a href="#!">enrol now</a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-4 col-md-6 col-sm-6">
+                                                <div class="xb-program__wrapper mt-30">
+                                                    <div class="xb-item--img text-center">
+                                                        <a href="#!"><img src="/assets/img/program/pro-img03.png" alt=""></a>
+                                                    </div>
+                                                    <div class="xb-item--holder">
+                                                        <div class="xb-item--deprt ul_li_between">
+                                                            <span class="xb-item--group"># Construction</span>
+                                                            <div class="xb-item--rating"><span>5.0</span> <img src="/assets/img/icon/rating.png" alt=""></div>
+                                                        </div>
+                                                        <h2 class="xb-item--title border-effect-2"><a href="#!">MBA in Management and Strategic..</a></h2>
+                                                        <ul class="xb-item--meta ul_li">
+                                                            <li><img src="/assets/img/icon/meta-icon01.png" alt="">280 Seat</li>
+                                                            <li><img src="/assets/img/icon/clock.png" alt="">14 Semester</li>
+                                                        </ul>
+                                                        <div class="xb-item--dep-btn">
+                                                            <a href="#!">enrol now</a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-4 col-md-6 col-sm-6">
+                                                <div class="xb-program__wrapper mt-30">
+                                                    <div class="xb-item--img text-center">
+                                                        <a href="#!"><img src="/assets/img/program/pro-img04.png" alt=""></a>
+                                                    </div>
+                                                    <div class="xb-item--holder">
+                                                        <div class="xb-item--deprt ul_li_between">
+                                                            <span class="xb-item--group"># Engineering</span>
+                                                            <div class="xb-item--rating"><span>5.0</span> <img src="/assets/img/icon/rating.png" alt=""></div>
+                                                        </div>
+                                                        <h2 class="xb-item--title border-effect-2"><a href="#!">MBA in Real Estate and Urban..</a></h2>
+                                                        <ul class="xb-item--meta ul_li">
+                                                            <li><img src="/assets/img/icon/meta-icon01.png" alt="">220 Seat</li>
+                                                            <li><img src="/assets/img/icon/clock.png" alt="">14 Semester</li>
+                                                        </ul>
+                                                        <div class="xb-item--dep-btn">
+                                                            <a href="#!">enrol now</a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div> -->
+                </div>
+            </section>
+            <section class="faq pt-115" data-bg-color="#F1F1E9" style="background-color: rgb(241, 241, 233);">
+                <div class="container">
+                    <!-- <div class="section-title text-center mb-60">
+                                        <span class="sub-title">Our academics offerings</span>
+                                        <h2 class="title">Tuition &amp; Fees</h2>
+                                    </div> -->
+                    <div class="faq-inner">
+
+                        <ul class="accordion_box clearfix">
+                            <li class="accordion block">
+                                <div class="acc-btn">
+                                    <span class="qus"><img src="/assets/img/icon/faq_01.svg" alt=""></span>
+                                    PROGRAMME OVERVIEW
+                                    <span class="arrow"><span></span></span>
+                                </div>
+                                <div class="acc_body current font" style="display: none;">
+                                    <div class="col-lg-12 mt-30">
+                                        <div class="course-single-content mt-25 mb-25">
+
+                                            <table
+                                                style="border-collapse: collapse; width: 100%;">
+                                                <tbody>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Programme
+                                                                Title</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Undergraduate
+                                                            Diploma in Computer Systems Engineering</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Programme
+                                                                Code</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">UGDIP-CSE</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Provider</b>
+                                                        </td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Ascencia International
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Licence
+                                                                Number</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">2021-018</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Institution
+                                                                Category</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Higher Education
+                                                            Institution</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Type of
+                                                                Course</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Qualification</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>MQF/EQF
+                                                                Level</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">5</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Total ECTS</b>
+                                                        </td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">60</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Total Learning
+                                                                Hours</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">1,500 Hours</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Contact
+                                                                Hours</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">300</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Supervised
+                                                                Placement/Practice Hours</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">70</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Self-Study
+                                                                Hours</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">960</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Assessment
+                                                                Hours</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">170</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Mode of
+                                                                Delivery</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Fully Face-to-Face
+                                                            Learning</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Mode of
+                                                                Attendance</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Full-Time /
+                                                            Part-Time</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Duration
+                                                                (Full-Time)</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">12 Months / 1 Year
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Duration
+                                                                (Part-Time)</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">24 Months / 2 Years
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Target
+                                                                Audience</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Ages 18+</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Language of
+                                                                Instruction</b></td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">English</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td scope="row" style="border:1px solid #ccc; padding:8px;"><b>Delivery Address</b></td>
+                                                        <td style="padding:8px;"><strong>Paris Campus :</strong> 50 avenue des Champs-Élysées, 75008
+                                                            Paris, France.
+                                                            <!-- <strong>Swieqi Campus :</strong> 88, 90 Triq It-Tiben, Swieqi SWQ 3034, Malta. -->
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;"><b>Subject Area</b>
+                                                        </td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Information and
+                                                            Communication Technologies; Engineering, Manufacturing and
+                                                            Construction</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </li>
+                            {{-- <li class="accordion block">
+                            <div class="acc-btn">
+                                <span class="qus"><img src="/assets/img/icon/faq_01.svg" alt=""></span>
+                                GENERAL INFORMATION
+                                <span class="arrow"><span></span></span>
+                            </div>
+                            <div class="acc_body current" style="display: none;">
+                    <div class="col-lg-12 mt-30">
+                        <div class="course-single-content mt-25">
+
+                         <h3>Duration</h3>
+                            <p>1 year full-time, 2 years part-time</p>
+                          <h3>Mode</h3>
+                            <p>Face-to-face</p>
+                           <h3>Next start date</h3>
+                            <p>October</p>
+                            <h3>Address where the program will be delivered</h3>
+                            <p>23, Vincenzo Dimech Street, Paris, Malta</p>
+                            <h3>Language of instruction</h3>
+                            <p>English language</p>
+                            <h3>Assessment</h3>
+                            <p>When it comes to assessment methods, we have included quite a variety that will allow learners with different learning styles and abilities to complete the programme successfully. Students will also have to prepare individual and team reports and presentations, apart from written and multiple-choice examinations. Most modules have a heavy assignment component which vary from term papers to implementing algorithms stemming from the unit.</p>
+                            <h3>MQF Level </h3>
+                            <p>Level 5</p>
+                            <h3>ACCREDITING BODY</h3>
+                            <p>Malta Further & Higher Education Authority</p>
+                            <h3>ECTS</h3>
+                            <p>60 Credits</p>
+                            <h3>Accreditation category</h3>
+                            <p>Higher Education Programme</p>
+
+                        </div>
+                    </div>
+
+                            </div>
+                        </li> --}}
+                            <li class="accordion block">
+                                <div class="acc-btn">
+                                    <span class="qus"><img src="/assets/img/icon/faq_02.svg" alt=""></span>
+                                    PROGRAMME STRUCTURE
+                                    <span class="arrow"><span></span></span>
+                                </div>
+                                <div class="acc_body font">
+                                    <div class="col-lg-12 mt-30">
+                                        <div class="course-single-content mt-25 mb-25">
+
+                                            {{-- <h2 style="font-family: Arial; color:#2c3e50;">6. Programme Structure</h2> --}}
+
+                                            <table
+                                                style="border-collapse: collapse; width: 100%;">
+                                                <thead>
+                                                    <tr style="background-color: #e9ecef;">
+                                                        <th style="border:1px solid #ccc; padding:8px;">Module Code</th>
+                                                        <th style="border:1px solid #ccc; padding:8px;">Module Title</th>
+                                                        <th style="border:1px solid #ccc; padding:8px;">ECTS</th>
+                                                        {{-- <th style="border:1px solid #ccc; padding:8px;">MQF Level</th> --}}
+                                                        <th style="border:1px solid #ccc; padding:8px;">Mode of Teaching
+                                                        </th>
+                                                        <th style="border:1px solid #ccc; padding:8px;">Mode of Assessment
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;">UGDIP-CSE-D1</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Basic Network and
+                                                            Technical IT Setup</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">10</td>
+                                                        {{-- <td style="border:1px solid #ccc; padding:8px;">5</td> --}}
+                                                        <td style="border:1px solid #ccc; padding:8px;">Lectures, guest
+                                                            speakers, demonstrations, hands-on practice</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Written continuous
+                                                            assessment (30%), Theory exam (70%)</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;">UGDIP-CSE-D2</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Building Server
+                                                            Platforms Part 1</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">15</td>
+                                                        {{-- <td style="border:1px solid #ccc; padding:8px;">5</td> --}}
+                                                        <td style="border:1px solid #ccc; padding:8px;">Lectures, guest
+                                                            speakers, demonstrations, hands-on practice</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Written continuous
+                                                            assessment (30%), Practical exam (70%)</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;">UGDIP-CSE-D3</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Building Server
+                                                            Platforms Part 2</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">15</td>
+                                                        {{-- <td style="border:1px solid #ccc; padding:8px;">5</td> --}}
+                                                        <td style="border:1px solid #ccc; padding:8px;">Lectures, guest
+                                                            speakers, demonstrations, hands-on practice</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Written continuous
+                                                            assessment (30%), Practical exam (70%)</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;">UGDIP-CSE-D4</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Network Engineering
+                                                        </td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">20</td>
+                                                        {{-- <td style="border:1px solid #ccc; padding:8px;">5</td> --}}
+                                                        <td style="border:1px solid #ccc; padding:8px;">Lectures, guest
+                                                            speakers, demonstrations, hands-on practice</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Written continuous
+                                                            assessment (30%), Theory exam (70%)</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td colspan="2"
+                                                            style="border:1px solid #ccc; padding:8px; font-weight:bold;">
+                                                            TOTAL</td>
+                                                        <td style="border:1px solid #ccc; padding:8px; font-weight:bold;">
+                                                            60</td>
+                                                        <td colspan="3" style="border:1px solid #ccc; padding:8px;">
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="accordion block">
+                                <div class="acc-btn">
+                                    <span class="qus"><img src="/assets/img/icon/faq_03.svg" alt=""></span>
+                                    TARGET GROUP AND ENTRY REQUIREMENTS
+                                    <span class="arrow"><span></span></span>
+                                </div>
+                                <div class="acc_body">
+                                    <div class="col-lg-12 mt-30">
+                                        <div class="course-single-content mt-25">
+                                            <h3>Target Group</h3>
+
+                                            <ul class="xb-list list-unstyled mb-25">
+                                                <p>Students who apply for this diploma programme are usually interested in
+                                                    computer
+                                                    networking and hands-on work, enhancing their personal knowledge of the
+                                                    subject and
+                                                    gaining hands-on experience in a subject that they love.</p>
+                                                <li>• 18+</li>
+                                                <li>• Interest in IT and technical networking</li>
+                                                <li>• Interested in hands-on technical work</li>
+                                            </ul>
+                                        </div>
+                                        <div class="course-single-content mt-25">
+
+                                            <ul class="xb-list list-unstyled mb-25">
+                                                <h3>Entry Requirements :</h3>
+
+                                                <li>
+                                                    <span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    MQF Level 4 qualification (or equivalent) in any subject.
+                                                </li>
+
+                                                <li>
+                                                    <span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    OR a minimum of 5 years of relevant industry experience (subject to RPL
+                                                    approval).
+                                                </li>
+
+                                                <li>
+                                                    <span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    B2-level English proficiency (IELTS 6.0 or equivalent).
+                                                </li>
+
+                                                <li>
+                                                    <span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Applicants with qualifications or work experience in IT/Computer Science
+                                                    will be given preference.
+                                                </li>
+
+                                                <li>
+                                                    <span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Submission of academic qualifications and transcripts (if applicable).
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            {{-- <li class="accordion block">
+                            <div class="acc-btn">
+                                <span class="qus"><img src="/assets/img/icon/faq_02.svg" alt=""></span>
+                            PROGRAMME UNITS
+                                <span class="arrow"><span></span></span>
+                            </div>
+
+                            <div class="acc_body">
+                <div class="col-lg-12 mt-30">
+                    <div class="course-single-content mt-25">
+                	<p>The full-time Undergraduate Diploma in Computer Networks Engineering will be carried out over an 12-month period, into 2 semesters and will be structured as follows:</p>
+                     <p><strong>MODULES</strong></p>
+                            <p><strong>Basic Network and Technical IT setup (10 ECTS)</strong><br>
+                            • Network Fundamentals<br>
+                            • Hardware Components<br>
+                            • Systems and Infrastructure<br>
+                            • Professional Development</p>
+                            <p><strong>Building Server Platforms Part 1 (15 ECTS)</strong><br>
+                            • Types of Server Platforms<br>
+                            • Microsoft Windows Server<br>
+                            • Linux Server<br>
+                            • Azure and Office 365 Setup</p>
+                            <p><strong>Building Server Platforms Part 2 (15 ECTS)</strong><br>
+                            • Hyper-V Setup<br>
+                            • Hybrid Server<br>
+                            • Installation of Web Server<br>
+                            • WAF Server<br>
+                            • Basic PHP</p>
+                            <p><strong>Network Engineering (20 ECTS)</strong><br>
+                            • Protocols<br>
+                            • Network Structures and Security<br>
+                            • Setting Up Cisco Firewall</p>
+
+
+
+                        </div>
+                    </div>
+                    </div>
+                        </li> --}}
+
+                            {{-- <li class="accordion block">
+                            <div class="acc-btn">
+                                <span class="qus"><img src="/assets/img/icon/faq_03.svg" alt=""></span>
+                              OUR MISSION & VALUES
+                                <span class="arrow"><span></span></span>
+                            </div>
+                            <div class="acc_body">
+                              <div class="col-lg-12 mt-30">
+                        <div class="course-single-content mt-25">
+                        <div class="elementor-widget-container">
+							<h3>Lifting Learners Higher &amp; Further:</h3>
+                            <p>Achieving your potential is Ascencia ambition. Through individualized monitoring of students, our teams are at the service of your future: come and present your projects to us, and we will do everything possible to help you make them a reality.<br>
+                            Our training courses are based on a participatory and innovative pedagogy based on the value of example and constant exchange between learners and experienced professionals. The realities of corporate life lie at the very heart of the personalized learning methods we employ. They are intended to identify potential and foster the vocations of managers and business developers.</p>
+                            <h3>Excellence, a Priority for Ascencia Malta:</h3>
+                            <p>Excellence is also embodied in our speakers, whom we recruit from among the best professionals in order to teach the company’s trades as they are practiced.</p>
+                                     </div>
+                        </div>
+                    </div>
+                </div>
+                        </li> --}}
+                            <li class="accordion block">
+                                <div class="acc-btn">
+                                    <span class="qus"><img src="/assets/img/icon/faq_04.svg" alt=""></span>
+                                    RELATIONSHIP TO OCCUPATION
+                                    <span class="arrow"><span></span></span>
+                                </div>
+                                <div class="acc_body">
+                                    <div class="col-lg-12 mt-30">
+                                        <div class="course-single-content mt-25">
+
+                                            <ul class="xb-list list-unstyled mb-25">
+                                                {{-- <h3>Relationship To Occupation</h3> --}}
+                                                <ol>
+                                                    <li>1. Junior Systems Engineer</li>
+                                                    <li>2. System Engineer</li>
+                                                    <li>3. 1st line officer (systems engineering) </li>
+                                                    <li>4. 2nd line officer (systems engineering)</li>
+                                                    <li>5. 3rd line officer (systems engineering)</li>
+                                                    <li>6. 1st line technical support (systems engineering)</li>
+                                                    <li>7. Junior technician (systems engineering)</li>
+                                                    <li>8. 2nd line technical support (systems engineering)</li>
+                                                    <li>9. Technician (systems engineering)</li>
+                                                    <li>10. 3rd line technical support (systems engineering)</li>
+                                                </ol>
+                                            </ul>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="accordion block">
+                                <div class="acc-btn">
+                                    <span class="qus"><img src="/assets/img/icon/faq_06.svg" alt=""></span>
+                                    PROGRAMME LEARNING OUTCOMES
+                                    <span class="arrow"><span></span></span>
+                                </div>
+                                <div class="acc_body">
+                                    <div class="col-lg-12 mt-30">
+
+                                        <div class="course-single-content mt-25">
+
+                                            <h3>Knowledge and Understanding</h3>
+                                            <p>The learner will be able to:</p>
+
+                                            <ul class="xb-list list-unstyled mb-25">
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Recall in depth theoretical and practical knowledge of network protocols
+                                                    which include the knowledge of the set up of firewalls and their diverse
+                                                    uses in practice.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Learn about and critically analyse the different types of servers and
+                                                    their services, including developing a solid foundation of knowledge of
+                                                    the installation, maintenance and troubleshooting of servers.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Acquire advanced knowledge of Microsoft 365 including set up of tenant,
+                                                    users, and management.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Develop in depth theoretical and practical knowledge of back up systems,
+                                                    including the practical knowledge of creating and maintaining back up
+                                                    systems.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Recall knowledge of navigating supplier forums (e.g., Cisco, Microsoft)
+                                                    as well as develop a strong know-how of dealing with potential issues
+                                                    with using third-party forums for troubleshooting and the ability to
+                                                    analyse this information critically in line with the client's needs.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Develop in depth theoretical knowledge of Apache and basic PHP.
+                                                </li>
+                                            </ul>
+
+                                            <h3>Skills</h3>
+                                            <p>The learner will be able to:</p>
+
+                                            <ul class="xb-list list-unstyled mb-25">
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Assemble a server — the server will be formed of many individual
+                                                    hardware components.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Installation of server services such as file server, DHCP server, active
+                                                    directory, DNS server, print server, web server and ad hoc servers
+                                                    according to the client's recommendations.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Participate in the setup of brand-new ICT Infrastructure and maintain
+                                                    existing systems including server setups, wired and wireless networks,
+                                                    communication and security systems.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Deploy basic coding in PHP.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Access client's documentation and update according to ongoing
+                                                    procedures.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Ability to field and answer client questions regarding network and
+                                                    services.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Implementation of network protocols.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Operate and set up Microsoft 365 tenants and managed services.
+                                                </li>
+                                                <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>
+                                                    Collaborate effectively with other ICT and infrastructure professionals.
+                                                </li>
+                                            </ul>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            {{-- <li class="accordion block">
+                            <div class="acc-btn">
+                                <span class="qus"><img src="/assets/img/icon/faq_05.svg" alt=""></span>
+                              STUDYING BENEFITS
+                                <span class="arrow"><span></span></span>
+                            </div>
+                            <div class="acc_body">
+                                   <div class="col-lg-12 mt-30">
+                        <div class="course-single-content mt-25">
+
+                         <ul class="xb-list list-unstyled mb-55">
+    							<ul>
+                                   <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>Gain a globally recognized degree taught in English</li>
+                                   <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>Emerging business tech career opportunities</li>
+                                   <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>No language barrier.</li>
+                                   <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>Schengen country</li>
+                                    <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>Easy visa process</li>
+                                    </ul><br>
+                                    <h3>Accreditation Category:</h3>
+                                    <ul>
+                                    <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>Higher Education Programme MQF Level 5 equivalent to EQF Level 5</li>
+                                    <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>MQF (Malta Quality Framework)</li>
+                                    <li><span><img src="/assets/img/icon/check-2.svg" alt=""></span>EQF (European Quality Framework)</li>
+                                </ul>
+
+                        </div>
+                    </div>
+                            </div>
+                        </li> --}}
+                            <li class="accordion block">
+                                <div class="acc-btn">
+                                    <span class="qus"><img src="/assets/img/icon/faq_06.svg" alt=""></span>
+                                    TEACHING, LEARNING, AND ASSESSMENT
+                                    <span class="arrow"><span></span></span>
+                                </div>
+                                <div class="acc_body">
+                                    <div class="col-lg-12 mt-30">
+
+                                        <div class="course-single-content mt-25">
+
+                                            <h3>General Pedagogical Methods</h3>
+                                            <p>
+                                                The Diploma in Computer Systems Engineering employs a comprehensive and
+                                                diverse pedagogical approach to ensure a well-rounded and effective learning
+                                                experience. The programme includes traditional lectures to provide
+                                                foundational theoretical knowledge, coupled with extensive hands-on practice
+                                                sessions that allow students to apply and reinforce their skills in
+                                                real-world scenarios. Demonstrations by instructors further clarify complex
+                                                concepts and techniques, while guest speakers from the industry offer
+                                                invaluable insights and perspectives on current trends and professional
+                                                practices. To cater to diverse learning needs, the programme incorporates a
+                                                variety of continuous and final assessment methods, including practical
+                                                exams, projects, presentations, and written tests, ensuring that all
+                                                students have the opportunity to showcase their understanding and abilities
+                                                in multiple ways.
+                                            </p>
+
+                                            <p>
+                                                When it comes to supervised placement and practice hours, practice equipment
+                                                from ISB Technologies will be brought to the Ascencia Malta premises for
+                                                students to use.
+                                            </p>
+
+                                            <h3>General Assessment Methods</h3>
+                                            <p>
+                                                To cater to diverse learning needs, the programme incorporates a variety of
+                                                continuous and final assessment methods, including practical exams,
+                                                projects, presentations, and written tests, ensuring that all students have
+                                                the opportunity to showcase their understanding and abilities in multiple
+                                                ways.
+                                            </p>
+
+                                            <h3>Grading and Progression</h3>
+                                            <p>
+                                                The grading system is as follows: Pass 60–69%, Merit 70–79%, Distinction
+                                                80%+.
+                                            </p>
+                                            <p>
+                                                For each module, students are required to achieve the minimum pass mark.
+                                                Students who fail the module have an opportunity to resit. Should the
+                                                student fail a second time, they will need to repeat the complete module.
+                                            </p>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="accordion block">
+                                <div class="acc-btn">
+                                    <span class="qus"><img src="/assets/img/icon/faq_02.svg" alt=""></span>
+                                    EXIT AWARDS
+                                    <span class="arrow"><span></span></span>
+                                </div>
+                                <div class="acc_body font pb-25">
+                                    <div class="col-lg-12 mt-30">
+                                        <div class="course-single-content mt-25">
+
+                                            <table
+                                                style="border-collapse: collapse; width: 100%;">
+                                                <thead>
+                                                    <tr style="background-color: #e9ecef;">
+                                                        <th style="border:1px solid #ccc; padding:8px;">Exit Award</th>
+                                                        <th style="border:1px solid #ccc; padding:8px;">MQF/EQF Level</th>
+                                                        <th style="border:1px solid #ccc; padding:8px;">ECTS</th>
+                                                        <th style="border:1px solid #ccc; padding:8px;">Required Module(s)
+                                                        </th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Award in Basic
+                                                            Network and Technical IT Setup</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">MQF Level 5</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">10 ECTS</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Basic Network and
+                                                            Technical IT Setup</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Award in Building
+                                                            Server Platforms Part 1</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">MQF Level 5</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">15 ECTS</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Building Server
+                                                            Platforms Part 1</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Award in Building
+                                                            Server Platforms Part 2</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">MQF Level 5</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">15 ECTS</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Building Server
+                                                            Platforms Part 2</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Award in Network
+                                                            Engineering</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">MQF Level 5</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">20 ECTS</td>
+                                                        <td style="border:1px solid #ccc; padding:8px;">Network Engineering
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+
+
+                        </ul>
+                    </div>
+                </div>
+
+
+            </section>
+            <section class="course_details_section section_space pb-0">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-10">
+                            <div class="course_details_content">
+                                <div class="course_details_item">
+                                    <p>
+                                    <h3 style="color: #a52a2a">Join Ascencia</h3>
+                                    </p>
+                                    <h4 class="details_item_title">Admission Process</h4>
+                                    <div class="details_item_desc">
+
+                                        <p>All students interested in further educational progress hold a level 4 or Level 5
+                                            at least 120 ECTS or equivalent.</p>
+
+                                        <div class="row">
+                                            <div class="col-lg-12">
+                                                <div class="admission_process_wrapper">
+                                                    <div class="process_step_card mb-3">
+                                                        <div class="step_number">1</div>
+                                                        <div class="step_content">
+                                                            <h5>STEP 1 - Evaluation of credentials</h5>
+                                                        </div>
+                                                    </div>
+                                                    <div class="process_step_card mb-3">
+                                                        <div class="step_number">2</div>
+                                                        <div class="step_content">
+                                                            <h5>STEP 2 - Application confirmation</h5>
+                                                        </div>
+                                                    </div>
+                                                    <div class="process_step_card mb-3">
+                                                        <div class="step_number">3</div>
+                                                        <div class="step_content">
+                                                            <h5>STEP 3 - Selection interview</h5>
+                                                        </div>
+                                                    </div>
+                                                    <div class="process_step_card mb-3">
+                                                        <div class="step_number">4</div>
+                                                        <div class="step_content">
+                                                            <h5>STEP 4 - Admission</h5>
+                                                        </div>
+                                                    </div>
+                                                    <div class="process_step_card mb-3">
+                                                        <div class="step_number">5</div>
+                                                        <div class="step_content">
+                                                            <h5>STEP 5 - Enrollment</h5>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <style>
+                .admission_process_wrapper {
+                    margin-top: 30px;
+                }
+
+                .process_step_card {
+                    background: #fff;
+                    border: 1px solid #e0e0e0;
+                    border-radius: 8px;
+                    padding: 20px;
+                    display: flex;
+                    align-items: center;
+                    transition: all 0.3s ease;
+                    position: relative;
+                    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+                }
+
+                .process_step_card:hover {
+                    transform: translateX(10px);
+                    box-shadow: 0 5px 20px rgba(139, 0, 0, 0.15);
+                    border-color: #8B0000;
+                }
+
+                .step_number {
+                    width: 50px;
+                    height: 50px;
+                    background: #8B0000;
+                    color: #fff;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 20px;
+                    font-weight: bold;
+                    margin-right: 20px;
+                    flex-shrink: 0;
+                }
+
+                .step_content h5 {
+                    color: #333;
+                    font-size: 16px;
+                    font-weight: 600;
+                    margin: 0;
+                }
+
+                .process_step_card:hover .step_number {
+                    background: #A52A2A;
+                }
+
+                .process_step_card:hover .step_content h5 {
+                    color: #8B0000;
+                }
+            </style>
+            <!-- course single end -->
+
+
+        </main>
+        <!-- main area end  -->
+
+
+    </div>
+@endsection

@@ -1,0 +1,26 @@
+name: Deploy Ascencia International Edu.mt Dev
+
+on:
+  push:
+    branches:
+      - dev
+
+jobs:
+  deploy:
+    name: Deploy to Ascencia International Edu.mt Dev Server
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1.2.2
+        with:
+          host: ${{ secrets.SERVER_HOST }}
+          username: root
+          key: ${{ secrets.SERVER_SSH_KEY }}
+          script: |
+            cd /var/www/dev
+            git checkout dev
+            git pull origin dev
+            # composer install --no-interaction --prefer-dist --optimize-autoloader
+            sudo -u www-data php artisan optimize:clear
+            # php artisan migrate --force

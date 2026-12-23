@@ -1,0 +1,95 @@
+.enrol-zf .zf-select {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+}
+.enrol-zf select.zf-select-native { display: none !important; }
+.enrol-zf .zf-select-trigger {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 38px;
+  padding: 0 34px 0 12px;
+  border: 1px solid var(--zf-border);
+  border-radius: 4px;
+  background: #fff;
+  color: #000;
+  font: inherit;
+  font-size: 14px;
+  line-height: 36px;
+  text-align: left;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.enrol-zf .zf-select::after {
+  content: '';
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  width: 8px;
+  height: 8px;
+  border-right: 1.6px solid #555;
+  border-bottom: 1.6px solid #555;
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+.enrol-zf .zf-select-trigger:focus-visible,
+.enrol-zf .zf-select-trigger[aria-expanded=true] {
+  outline: 0;
+  border-color: var(--zf-accent);
+  box-shadow: 0 0 0 1px var(--zf-accent);
+}
+.enrol-zf .has-error .zf-select-trigger { border-color: var(--zf-error); }
+.enrol-zf .zf-select-trigger:disabled { cursor: not-allowed; opacity: .6; }
+.zf-select-panel {
+  position: fixed;
+  z-index: 100000;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .15);
+  color: #000;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+}
+.zf-select-panel[hidden] { display: none !important; }
+.zf-select-panel .zf-select-search {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  width: 100%;
+  min-width: 0;
+  height: 42px;
+  margin: 0 0 8px;
+  padding: 8px 10px;
+  border: 1px solid #cfcfcf;
+  border-radius: 4px;
+  background: #fff;
+  color: #000;
+  font: inherit;
+  font-size: 16px;
+  line-height: 24px;
+}
+.zf-select-panel .zf-select-search:focus { outline: 2px solid #c00000; outline-offset: -2px; }
+.zf-select-options {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.zf-select-option {
+  padding: 11px 10px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  cursor: pointer;
+}
+.zf-select-option[aria-selected=true] { background: #fce8ec; font-weight: 600; }
+.zf-select-option.is-active { background: #f1f1f1; outline: 1px solid #c00000; outline-offset: -1px; }
+.zf-select-option[aria-disabled=true] { opacity: .5; cursor: not-allowed; }
+.zf-select-empty { margin: 0; padding: 12px 10px; line-height: 1.5; }
